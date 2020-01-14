@@ -1,4 +1,6 @@
-Floor plan https://github.com/MakeBmth/Processing_Open_Day/blob/master/Bandstand/Floorplans/floorplan%20existing.pdf
+Floor plan:
+
+https://github.com/MakeBmth/Processing_Open_Day/blob/master/Bandstand/Floorplans/floorplan%20existing.pdf
 
 <img src='https://github.com/MakeBmth/Processing_Open_Day/blob/master/Bandstand/Images/IMG_20200114_100332.jpg' width='640'>
 
