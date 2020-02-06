@@ -41,6 +41,21 @@ Liability Insurance
 
 ## Ideas - W.I.P. -
 
+Link back to processing day - thats the point eh
+
+Hardware:
+	LED Matrixes
+		8x AdaFruit 16 x 32 boards
+		Several custom 8x8 grids (large)
+	Projector 
+		Short Throw / Rear Projection - large screen size
+	Thermal Printers
+		Several, running via Processing on Pi 
+	Drawing Machines
+		PolarGraph / CoreXY machines - maybe 3  
+	Audio extravaganza 
+Evening of music and reactionary visuals!
+
 Workshops:
 	
 	4 zones / areas
