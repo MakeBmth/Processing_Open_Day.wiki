@@ -38,3 +38,31 @@ Liability Insurance
 * Props - lights, drawing machines etc
 * Funding? where are we going to get all our NeoPixels from?!
 * We have TVs etc and a projector
+
+## Ideas - W.I.P. -
+
+Workshops:
+	
+	4 zones / areas
+	Covering each of the hardware
+	Hardware to have an introductory script running to get people going
+	Each zone to have its own tech specialist to run that space, spend time running over the 
+	Hardware / software on offer, how it works, bit of an explanation / demo (30 mins / 1 hr)
+	
+	Play some examples of the audio that will be played during the evening set - provide an understanding  / something to work from
+	
+	Get ideas of what could be created for the remainder of the session - thinking about 5 hrs including breaks - all depends on venue! 
+	
+	10:00 intro to day - set groups - demo of hardware & software
+	11:00 audio examples + idea generation
+	11:30  generate new work / modify existing
+	12:30 break
+	13:30 generate new work / modify existing
+	
+	17:00 audio starts  
+	19:00 day ends 
+	
+	Venue requirements
+		Loud, looks nice, available Saturday! 
+		
+
