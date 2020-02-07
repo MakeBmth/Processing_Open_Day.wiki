@@ -14,10 +14,14 @@ Proceedings?
 
 
 ## Why
-Processing Foundation's community day! Will forgo the community aspect - get some of the sound people involved to help out, get students to be the people that create the code
+Processing Foundation's community day! Create a Strapline for the event 'join us for a creative day of coding using Processing, where we explore the translation from live coding audio performances with to image using a range of hardware outputs such as LED panels, thermal printers and drawing machines!'....for example!
 
 
-## Where
+
+
+## Where - UPDATE - 
+Early stage discussion of using the first floor of Buffalo Bar, Landsdown, Bournemouth
+Offers several spaces to run the workshop, house our activities, drink some beers and have a performance at the end of the evening
 [Bandstand in Bmth gardens](Bandstand)
 A nice visible space to  freak out the normies with our processing based audio visual extravaganza! We'll be on show from all angles in our glass bandstand! 
 
@@ -27,6 +31,7 @@ With bandstand we have to be out by 8:00 so outward led/projector display probab
 Suggestions: 
 * Pavilion space
 * Uni Studios
+* now looking like the Bufallo Bar First Floor. 
 
 We could run a workshop in May for Processing day and revist the bandstand in Winter.
 
