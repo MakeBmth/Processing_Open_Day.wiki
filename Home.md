@@ -54,7 +54,7 @@ Hardware:
 * Drawing Machines
 * 	PolarGraph / CoreXY machines - maybe 3  
 * Audio extravaganza 
-*       Evening of music and reactionary visuals!
+* 	Evening of music and reactionary visuals!
 
 Workshops:
 	4 zones / areas
