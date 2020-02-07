@@ -44,27 +44,26 @@ Liability Insurance
 Link back to processing day - thats the point eh
 
 Hardware:
-* 	LED Matrixes
-* 		8x AdaFruit 16 x 32 boards
-* 		Several custom 8x8 grids (large)
-* 	Projector 
-* 		Short Throw / Rear Projection - large screen size
-* 	Thermal Printers
-* 		Several, running via Processing on Pi 
-* 	Drawing Machines
-* 		PolarGraph / CoreXY machines - maybe 3  
-* 	Audio extravaganza 
-*               Evening of music and reactionary visuals!
+* LED Matrixes
+* 	8x AdaFruit 16 x 32 boards
+* 	Several custom 8x8 grids (large)
+* Projector 
+* 	Short Throw / Rear Projection - large screen size
+* Thermal Printers
+* 	Several, running via Processing on Pi 
+* Drawing Machines
+* 	PolarGraph / CoreXY machines - maybe 3  
+* Audio extravaganza 
+*       Evening of music and reactionary visuals!
 
 Workshops:
-	
 	4 zones / areas
 	Covering each of the hardware
 	Hardware to have an introductory script running to get people going
 	Each zone to have its own tech specialist to run that space, spend time running over the 
 	Hardware / software on offer, how it works, bit of an explanation / demo (30 mins / 1 hr)
 	
-	Play some examples of the audio that will be played during the evening set - provide an understanding  / something to work from
+	Play some examples of the audio that will be played during the evening set - provide an understanding  / something                to work from
 	
 	Get ideas of what could be created for the remainder of the session - thinking about 5 hrs including breaks - all depends on venue! 
 	
