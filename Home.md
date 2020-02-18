@@ -51,9 +51,8 @@ Workshops:
 
 	17:30 begin a demo of each station / presentation of audio visual responses. 
 	18:30 Tidy up real fast 
+	19:00 Have to be out
+	19:30 drink booze!
  
 	
-	Venue requirements
-		Loud, looks nice, available Saturday! 
-		
 
