@@ -1,53 +1,30 @@
-Welcome to the Processing_Open_Day wiki!
+Welcome to the Bournemouth Processing_Open_Day 2020 wiki!
 
 ## What
-Do some processing to flash some lights to sound?
-Proceedings? 
-* arrive on site
-* setup space
-* create some programs
-* work with sound people and visual people
-* algo rave from 5 or something??
-* Drawing machines?
-* LED displays
-* Projector? (Showing the live coding for the Alogorave at night. Processing stuff during day? (Maybe low res processing stuff)
+Explore creative coding using Processing; Drawing machines, thermal printers and LED Matrixes will be responding and visualising live coded audio.  
+
+Take part in a range of activities and learn the steps to make your own visualisations!
+
+The event has been put together in collaboration by academics at the Arts University Bournemouth and Bournemouth University with special (and helpful!) guests of Make Bournemouth.
+
+The day will come to an end with live performances of both audio and hardware, creating original artwork for future exhibitions.
 
 
 ## Why
-Processing Foundation's community day! Create a Strapline for the event 'join us for a creative day of coding using Processing, where we explore the translation from live coding audio performances with to image using a range of hardware outputs such as LED panels, thermal printers and drawing machines!'....for example!
 
+We're taking part in this years Processing Foundation's Community Open Day - which proves to be a great opportunity to get ourselves organised to showcase existing and create new work. A assemblage of collaborators have come together to bring their practice into the field. We hope to bring the community of creative coders from a range of disciplines together from Bournemouth and the South West. By putting together these activities it is hoped that we are able to boarded our scope of active computational creative practitioners. 
 
-
-
-## Where - UPDATE - 
-Early stage discussion of using the first floor of Buffalo Bar, Landsdown, Bournemouth
-Offers several spaces to run the workshop, house our activities, drink some beers and have a performance at the end of the evening
-[Bandstand in Bmth gardens](Bandstand)
-A nice visible space to  freak out the normies with our processing based audio visual extravaganza! We'll be on show from all angles in our glass bandstand! 
-
-Location TBD
-
-With bandstand we have to be out by 8:00 so outward led/projector display probably not doable.
-Suggestions: 
-* Pavilion space
-* Uni Studios
-* now looking like the Bufallo Bar First Floor. 
-
-We could run a workshop in May for Processing day and revist the bandstand in Winter.
 
 ## When
-Sat 23rd May 2020
+Sat 16th May 2020
+
+## Where - UPDATE - 
+Buffalo Bar, Landsdown, Bournemouth, BH8 8AD - Upstairs. 
+We get there for 1pm, set up and get on it straight away! 
+space for multiple activities throughout the day (see below) with access to power. 
+We need to re visit the site and guage what equiptment we need to take (tables / chairs / pooltable cover, window blackout).
 
 ## What we need
-Liability Insurance
-* Props - lights, drawing machines etc
-* Funding? where are we going to get all our NeoPixels from?!
-* We have TVs etc and a projector
-
-## Ideas - W.I.P. -
-
-Link back to processing day - thats the point eh
-
 Hardware:
 * LED Matrixes
 * 	8x AdaFruit 16 x 32 boards
@@ -66,20 +43,15 @@ Workshops:
 	Covering each of the hardware
 	Hardware to have an introductory script running to get people going
 	Each zone to have its own tech specialist to run that space, spend time running over the 
-	Hardware / software on offer, how it works, bit of an explanation / demo (30 mins / 1 hr)
+	Each zone to have its own audio person to collaborate with teh tech specialist, code, machine / hardware and  participants. 
+	approx. 5hrs for the day between setup and breakdown periods
 	
-	Play some examples of the audio that will be played during the evening set - provide an understanding  / something                to work from
-	
-	Get ideas of what could be created for the remainder of the session - thinking about 5 hrs including breaks - all depends on venue! 
-	
-	10:00 intro to day - set groups - demo of hardware & software
-	11:00 audio examples + idea generation
-	11:30  generate new work / modify existing
-	12:30 break
-	13:30 generate new work / modify existing
-	
-	17:00 audio starts  
-	19:00 day ends 
+	13:00 Arrive on site (setup)
+        13:30 PCD starts - each zone / station / area to have a peice of tech, creative coder, audio person and participants. Demo of the machine with some basic scripts to explore the possibilities. Demo of some audio and what their approach is - conversation about what can be achieved, scope for the day's outputs. 
+
+	17:30 begin a demo of each station / presentation of audio visual responses. 
+	18:30 Tidy up real fast 
+ 
 	
 	Venue requirements
 		Loud, looks nice, available Saturday! 
