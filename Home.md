@@ -38,6 +38,24 @@ Hardware
 * Audio extravaganza 
   * Evening of music and reactionary visuals!
 
+Couple of extension cables each space
+laptops for each space (bring own?)
+Find out what audio ppl. need (I know the PA is something you can plug into easy (phono cables)).
+built in laptop mics or external jobbies?!
+Cover for pool table
+blackout for the windows (Buffalo to do?)
+projector screen?
+projectors
+another visit to site - check power - check space - create 'floorplan' to put everybody
+
+
+
+
+----
+
+Scripts
+programs that we can hack and play around with! 
+
 ## Workshops
 
 4 zones / areas
