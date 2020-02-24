@@ -58,16 +58,16 @@ programs that we can hack and play around with!
 
 ## Workshops
 
-4 zones / areas
-Covering each of the hardware
-Hardware to have an introductory script running to get people going
-Each zone to have its own tech specialist to run that space, spend time running over the 
-Each zone to have its own audio person to collaborate with teh tech specialist, code, machine / hardware and  participants. 
-approx. 5hrs for the day between setup and breakdown periods
+-4 zones / areas
+-Covering each of the hardware
+-Hardware to have an introductory script running to get people going
+-Each zone to have its own tech specialist to run that space, spend time running over the 
+-Each zone to have its own audio person to collaborate with teh tech specialist, code, machine / hardware and  participants. 
+-approx. 5hrs for the day between setup and breakdown periods
 	
-13:00 Arrive on site (setup)
-13:30 PCD starts - each zone / station / area to have a peice of tech, creative coder, audio person and participants. Demo of the machine with some basic scripts to explore the possibilities. Demo of some audio and what their approach is - conversation about what can be achieved, scope for the day's outputs. 
-17:30 begin a demo of each station / presentation of audio visual responses. 
-18:30 Tidy up real fast 
-19:00 Have to be out
-19:30 drink booze!
+-13:00 Arrive on site (setup)
+-13:30 PCD starts - each zone / station / area to have a peice of tech, creative coder, audio person and participants. Demo of the machine with some basic scripts to explore the possibilities. Demo of some audio and what their approach is - conversation about what can be achieved, scope for the day's outputs. 
+-17:30 begin a demo of each station / presentation of audio visual responses. 
+-18:30 Tidy up real fast 
+-19:00 Have to be out
+-19:30 drink booze!
