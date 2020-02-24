@@ -72,3 +72,7 @@ programs that we can hack and play around with!
 - 19:00 Have to be out
 - 19:30 drink booze!
 - Dashes work just as well
+
+## Examples / Inspiration
+https://www.instagram.com/explore/tags/drawingmachine/
+
