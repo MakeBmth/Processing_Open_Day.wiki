@@ -29,6 +29,8 @@ Hardware
 * LED Matrixes
   * 8x AdaFruit 16 x 32 boards
   * Several custom 8x8 grids (large)
+  * LED cube? (Brian)
+  * PSUs for LEDs and drawing machines
 * Projector 
   * Short Throw / Rear Projection - large screen size
 * Thermal Printers
@@ -40,14 +42,15 @@ Hardware
 
 * Couple of extension cables each space
 * laptops for each space (bring own?)
-* Find out what audio ppl. need (I know the PA is something you can plug into easy (phono cables)).
-* built in laptop mics or external jobbies?!
+* Find out what audio ppl. need (I know the PA is something you can plug into easy (phono cables)). 
+*  Audio in cables for laptops? Or [OSC](http://opensoundcontrol.org/implementations)
+* built in laptop mics or external jobbies?!  (USB)
 * Cover for pool table
 * blackout for the windows (Buffalo to do?)
 * projector screen?
 * projectors
-* another visit to site - check power - check space - create 'floorplan' to put everybody
-
+* another visit to site - check power - check space - create 'floorplan' to place everybody
+* Transport (Ed to get van from work?)
 
 
 
@@ -71,8 +74,17 @@ programs that we can hack and play around with!
 - 18:30 Tidy up real fast 
 - 19:00 Have to be out
 - 19:30 drink booze!
-- Dashes work just as well
+
 
 ## Examples / Inspiration
 https://www.instagram.com/explore/tags/drawingmachine/
+
+## Ideas
+Have at least one drawing machine and one LED thing working out of the box so we can set those up on the day so it looks like we know what we are doing.
+Live drawing machines - MQTT sending a small drawing from anyone.
+Warping images or geometric shapes.
+Physical interface [nanoKontrol2 - Korg](https://www.korg.com/uk/products/computergear/nanokontrol2/) to affecting drawing machines and/or leds.
+
+## Notes
+We need to know processing and at a couple of librarys each
 
