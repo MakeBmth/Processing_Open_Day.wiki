@@ -47,10 +47,15 @@ Hardware
 * built in laptop mics or external jobbies?!  (USB)
 * Cover for pool table
 * blackout for the windows (Buffalo to do?)
-* projector screen?
-* projectors
+* projector screen? investigate low (blanket?) cost OR Ed's got 2x 40inch screen thingies 
+* projectors - got a fancy new one
 * another visit to site - check power - check space - create 'floorplan' to place everybody
 * Transport (Ed to get van from work?)
+
+* Audio people requirements!
+* find out what they are!!
+
+
 
 
 
@@ -68,13 +73,21 @@ programs that we can hack and play around with!
 - Each zone to have its own audio person to collaborate with teh tech specialist, code, machine / hardware and  participants. 
 -approx. 5hrs for the day between setup and breakdown periods
 	
-- 13:00 Arrive on site (setup)
+- 13:00 Arrive on site (setup) - maybe 1hr+ to setup? open the doors but make it aware its the nitty gritty setup phase
 - 13:30 PCD starts - each zone / station / area to have a peice of tech, creative coder, audio person and participants. Demo of the machine with some basic scripts to explore the possibilities. Demo of some audio and what their approach is - conversation about what can be achieved, scope for the day's outputs. 
+- thinking that we're doing our own thing - if anyone pops in, happy to chat / explain / work with...opposed to 'here Is how to use processing 101' 
 - 17:30 begin a demo of each station / presentation of audio visual responses. 
 - 18:30 Tidy up real fast 
 - 19:00 Have to be out
 - 19:30 drink booze!
 
+-- other thoughts:
+invite ppl. to bring own equiptment with them. We're not providing 10 Laptops for example. 
+introduce processing as an IDE for creative coders.....
+
+deliver some core things that gets everyone on board with processing - to help each other out and 
+here we introduce the core approached to the day - audio reactive, libraries, some sketches that our guys have created
+audio people to do a 10 min intro also where they can explain their work + demo their work + discuss opportunities for collaboration. 
 
 ## Examples / Inspiration
 https://www.instagram.com/explore/tags/drawingmachine/
