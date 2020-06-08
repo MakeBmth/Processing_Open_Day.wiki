@@ -9,6 +9,10 @@ The event has been put together in collaboration by academics at the Arts Univer
 
 The day will come to an end with live performances of both audio and hardware, creating original artwork for future exhibitions.
 
+!!UPDATE!!
+
+Well no surprise that due to the global pandemic, this all got postponed! Still thinking of alternatives - likely summertime though! It also might be a little different, such as venue change, music / sonic changes given availaiblity of participants - OR we run it online... 
+Processing have been holding their community day online... 
 
 ## Why
 
@@ -16,13 +20,20 @@ We're taking part in this years Processing Foundation's Community Open Day - whi
 
 
 ## When
-Sat 16th May 2020
+~~Sat 16th May 2020~~
+not sure - maybe August or September? Early September could be a good time - a couple of months from now (early June) to get back into the flow, lockdown easing either partially or fully... 
+
 
 ## Where - UPDATE - 
 Buffalo Bar, Landsdown, Bournemouth, BH8 8AD - Upstairs. 
 We get there for 1pm, set up and get on it straight away! 
 space for multiple activities throughout the day (see below) with access to power. 
-We need to re visit the site and guage what equiptment we need to take (tables / chairs / pooltable cover, window blackout).
+We need to re visit the site and guage what equiptment we need to take (tables / chairs / pool table cover, window blackout).
+
+Again this has all gone out the window now - no venue currently thought about / highlighted. 
+Likely somewhere that permits 2m social distancing! 
+OR
+We run it online which I think could work quite well. apart from Latency issues but perhaps that's a Brian question as was looking into options. 
 
 ## What we need
 Hardware
@@ -61,8 +72,35 @@ Hardware
 
 ----
 
-Scripts
-programs that we can hack and play around with! 
+## Drawing machine (DM)
+Live passthrough from Processing to GRBL functions
+Processing sketch for above
+* include GUI for paper size, artwork spacing / scale etc
+* set zero / home
+* range of variables and sliders
+* other machine control?
+* pen position on screen? 
+
+## DM Sketches
+A couple have been suggested, and a few have been started:
+* Joy Division esque linear waveforms of captured audio, plotted point by point along a line. Perhaps one line (row) per minute, subdivided into 20 segments with total 10 rows.
+* similar waveform but plotted in a spiral, real time / near real time
+* create a function that listens to audio over a set time, and generates predefined forms to be plot on the page, not real time drawing. Was thinking of a Kandinsky drawing, with geometries appearing randomly on the page. 
+*squares / grids / cubes generated through audio analysis  
+
+## FadeCady (FC) 8x8 grid 
+What's going on here then!
+## drafted and sent off for 16 cubes to be cut
+## quote of £25 each - to £350. £100 in credit, £250 to pay / 16 = £15 each
+## Assuming they fit together perfectly, its only a matter of construction, possibly painting black, installing the reflective tape, joining the 4 together
+
+## FC Sketches
+What are we visualising here?! 
+* WirlyNoise Sketch - random (noise) - couple colour map or scrub through the noise function
+* MetaBall - the Shiffman example runs on the grid well
+* OPenCV - render the grid as a low res screen, perhaps audio changing colour, number / size of partials etc? 
+* geometric lines / flashes / fills etc. A bit square pusher.
+
 
 ## Workshops
 
@@ -99,5 +137,5 @@ Warping images or geometric shapes.
 Physical interface [nanoKontrol2 - Korg](https://www.korg.com/uk/products/computergear/nanokontrol2/) to affecting drawing machines and/or leds.
 
 ## Notes
-We need to know processing and at a couple of librarys each
+We need to know processing and at a couple of libraries each
 
