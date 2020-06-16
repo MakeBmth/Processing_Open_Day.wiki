@@ -1,3 +1,63 @@
+
+What was fundamentally a get together, an introduction to Processing and geek out evening in a pub; it is now somewhat in limbo.
+At the very end of you can see what our original plan was. Now, though, we have new 'non' plans – and once again find ourselves drifting through endless iterations with no end in sight!
+Processing Community day is now online, and at this time I’m not sure when / if there are others scheduled for 2020 (nothing on their calendar).
+
+So, we are on our own again!
+
+## Who
+We’re Make Bournemouth – 5 or so people who have been hanging out on Teams and Slack, cobbling together LED Matrix, Adafruit FadeCandy scripts and a couple of drawing machines, a CoreXY and a Polargraph.
+There may be… A couple of academics from the Arts University Bournemouth (AUB) who are to lend a hand, at idea generation, tech support or producing a piece of their own work.
+Originally we had some academics from Bournemouth University (BU) who were to work with us on the day to generate some audio for us to work to.  
+
+## What
+
+What is the story? 
+Using:
+8x8 LArge FadeCany matrix  – mirrors what RGB val at a certain point on the screen. So, a low res / abstract output. Will be making 12 in total, 3 grids comprised of 4 matrixes.  
+8x8 small FadeCAndy matrix that Brian will use and spread about the place! 
+
+
+## Why
+What is the bollocks? 
+Covid related – bring people together despite being distances – would require a network infrastructure of sorts thing…?
+Could there be a front end? A website and it does a thing? An amorphous blob that goes between each other…. 
+Arty bollocks – more than just a series of matrixes that does stuff
+ideas time... What are we going to do with these matrixes?
+Emotive endpoint? What are we trying to get people to think? Dance or cry?
+
+## Where
+People’s living rooms
+Light up Poole
+Gorilla gardens light show
+
+## When
+Ahhh who knows?!
+I want to do it by early sept as will be run off feet due to job, don’t want this to drag on forever – want closure / endpoint in sight. That said….
+Students could make up numbers!  Students could respond to (extend life of project, out of storage) 
+Light up Poole was in Jan 2020, so likely Jan 2021 (extend life of project, out of storage) 
+Gorilla gardens light show…November?? (extend life of project, out of storage)
+
+## How 
+Continue to develop the hardware to a workable state – nearly three!
+Explore a web interface for processing or something?
+Consider the use of sonicPi  -what can it do over a network?
+Use the PI to do online stuff??
+can they be connected to the web?
+can they relay messages to each other?
+could a website control them?
+All great ideas Asha thanks – easy to map shit onto this…
+Transfer of transfer transfer transfer
+Drawing machines? 
+Was thinking of audio responsive stuff for this… 
+Map movement using blobs (OpenCV)
+Frame buffer to create a low res on screen display 
+Expand on the control …. Interfaces?
+NodeRed – to phone? 
+Shapes from sounds? 
+
+## legacy below
+
 Welcome to the Bournemouth Processing_Open_Day 2020 wiki!
 
 ## What
@@ -38,10 +98,8 @@ We run it online which I think could work quite well. apart from Latency issues 
 ## What we need
 Hardware
 * LED Matrixes
-  * 8x AdaFruit 16 x 32 boards
   * Several custom 8x8 grids (large)
-  * LED cube? (Brian)
-  * PSUs for LEDs and drawing machines
+   * PSUs for LEDs and drawing machines
 * Projector 
   * Short Throw / Rear Projection - large screen size
 * Thermal Printers
